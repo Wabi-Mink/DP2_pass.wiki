@@ -11,6 +11,7 @@ This can be viewed on our [Trello board](https://trello.com/invite/b/ZXYY6p4g/6c
 ***
 
 ### Using Images 
+This is just one quick example, feel free to upload images to repository and link via that instead :)
 1. In order to insert images we will be using the _Issues_ tab of the repository
 
 ![Issues menu bar](https://user-images.githubusercontent.com/61999686/80301145-b14b8b00-87e5-11ea-82db-fe3fb1e91c70.png)
