@@ -1,4 +1,5 @@
 [Formatting Rules/Additional Notes](https://github.com/Wabi-Mink/DP2_pass/wiki/Formatting-rules-and-notes)
+
 **Project Proposal**
 * [Background](https://github.com/Wabi-Mink/DP2_pass/wiki/Background-Information-and-Research---Pass-Project)
 * [Product Scope](https://github.com/Wabi-Mink/DP2_pass/wiki/Project-Scope)
