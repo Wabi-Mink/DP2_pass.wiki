@@ -5,7 +5,7 @@
 2. Link the relevant information in text
 
 
-This can be viewed on our [Trello board](https://trello.com/invite/b/DkLbf8x9/302bd8883d6de298b59c97e0322a6d27/wiki-documentation) :
+This can be viewed on our [Trello board](https://trello.com/invite/b/ZXYY6p4g/6cb5bab4dfa671f093cfd3af99d99a75/pass-project) :
 > `This can be viewed on our [Trello board](trello link)`
 
 ***
