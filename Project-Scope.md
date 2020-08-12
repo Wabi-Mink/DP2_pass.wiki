@@ -1,6 +1,6 @@
 # Scope
 
-* Provide an electronic based system to record sales
+* Provide PHP an electronic based system to record their sales
 
 * Provide a graphical UI that is able to;
      * Keep track of the company’s inventory (medical, health products and accessories)   
