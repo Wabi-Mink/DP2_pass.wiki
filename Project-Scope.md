@@ -1,4 +1,4 @@
-Scope:
+# Scope
 
 * Provide an electronic based system to record sales
 
