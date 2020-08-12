@@ -1,5 +1,7 @@
 # Scope
 
+Project will commence once...
+
 * Provide PHP an electronic based system to record their sales
 
 * Provide a graphical UI that is able to;
@@ -12,3 +14,7 @@
           * Stock that is selling and not selling well? (optional)
 
 * Reports produced must be easily converted into CSV for further uses
+
+**Assumptions**
+
+**Exclusions**
