@@ -1,17 +1,28 @@
+# Deliverables
+* Fully working source code
+* Finished Product meeting client requirements
+* Clear code documentation for any further maintenance/development.
+* Training documentation that clearly communicates system operation and effective use
+ 
 ## Sprint 1
-- Add a sales record
-- Edit a sales record
-- Display a sales record
-- Display monthly sales report
-- Design intuitive UI for main features
+* Implement a mySQL database
+* Design UI
+* Add sales records to database
+* Edit sale records
+* Display sale records
+* Display monthly sales report
+* Add item Information (inventory)
+* Edit item information
 
 ## Sprint 2
-- Predict the sales of an item on a monthly basis
-- Predict the sales of a group of similar items on a monthly basis
-- Generate a monthly sales report as a CSV file
-- Create intuitive UI for main features and integrate with systems.
+* Generate a monthly sales report as CSV
+* Display Item Information
+* Predict sales of an item monthly
+* Predict sales of a group of items monthly
+* Alerts for low stock
+* Implement sales reducing stock automatically
+* Create UI
+* Login system
+* Online data sync
+* Software information/Hand over
 
-## Sprint 3
-- Display sales records as a graph.
-- Display sales predictions as a graph.
-- Write a simple guide for using the software.
