@@ -1,5 +1,3 @@
-## Scope
-
 PHP has proposed that an application that analyses sales data, outputting weekly/monthly reports would target the raised issues and improve the business’s workflow. A user-friendly graphic interface is requested to ensure that staff can effectively work. Additionally, PHP requires all reports to be CSV supported for further analysis.
  
 The solution must contain the following features:
